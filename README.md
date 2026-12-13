@@ -8,6 +8,17 @@
 
 </div>
 
+## 🎨 NEUBRUTALIST POSTER GALLERY
+
+15 original, animated project-inspired posters. Each SVG is a separate, scalable design with bold colors, heavy outlines, and reduced-motion support.
+
+<table>
+<tr><td align="center"><img src="assets/neubrutalism-posters/01.svg" alt="Animated poster 1: MADE FOR MEMORIES" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/02.svg" alt="Animated poster 2: WEDDING FAVORS" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/03.svg" alt="Animated poster 3: ENGAGEMENT" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/04.svg" alt="Animated poster 4: VINYL MIRRORS" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/05.svg" alt="Animated poster 5: WELCOME BOARD" width="100%" /></td></tr>
+<tr><td align="center"><img src="assets/neubrutalism-posters/06.svg" alt="Animated poster 6: PERSONAL TOUCH" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/07.svg" alt="Animated poster 7: GIFT WITH CARE" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/08.svg" alt="Animated poster 8: HAPPY DETAILS" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/09.svg" alt="Animated poster 9: BROWSE THE GALLERY" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/10.svg" alt="Animated poster 10: ORDER ON WHATSAPP" width="100%" /></td></tr>
+<tr><td align="center"><img src="assets/neubrutalism-posters/11.svg" alt="Animated poster 11: ARABIC + ENGLISH" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/12.svg" alt="Animated poster 12: FOR YOUR MOMENT" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/13.svg" alt="Animated poster 13: FULLA FINDS" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/14.svg" alt="Animated poster 14: HANDMADE FEELING" width="100%" /></td><td align="center"><img src="assets/neubrutalism-posters/15.svg" alt="Animated poster 15: FULLA" width="100%" /></td></tr>
+</table>
+
+
 <table>
 <tr><td width="55%" valign="top">
 
